@@ -1,0 +1,1 @@
+const t=new Date('2026-07-18T05:50:00+02:00');function u(){let d=t-new Date();if(d<0)d=0;let s=Math.floor(d/1000),D=Math.floor(s/86400);s%=86400;let H=Math.floor(s/3600);s%=3600;let M=Math.floor(s/60);let S=s%60;cd.textContent=`${D} days ${H} h ${M} m ${S} s`;}u();setInterval(u,1000);
